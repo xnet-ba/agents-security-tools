@@ -1,0 +1,9 @@
+MIT License — xnet-ba/agents-security-tools (vlastita implementacija skillova).
+
+Atribucije (nisu obuhvaćene ovom licencom):
+- Metodološke ideje prema: Jason Haddix, "The Bug Hunter's Methodology"
+  (https://github.com/jhaddix/tbhm) — izvor bez objavljene licence; sadržaj NIJE
+  kopiran, tijekovi su parafrazirani vlastitim riječima.
+- HUNT klase parametara: bugcrowd/HUNT (Apache-2.0), autori JP Villanueva + Jason Haddix.
+- SecLists (upute upućuju uzvodno): Daniel Miessler.
+- Alati trećih strana zadržavaju vlastite licence (MIT / Apache-2.0 / LGPL-2.1).
